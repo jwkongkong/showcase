@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>日本爵士发展史 · 1920s–现在</title>
+<style>
+  :root {
+    --bg: #101318;
+    --card: #1a1f27;
+    --line: #b0413e;
+    --text: #e9e6df;
+    --muted: #9aa0a8;
+    --accent: #d05a50;
+    --accent2: #c9a35c;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "PingFang SC", "Hiragino Sans GB", "Hiragino Kaku Gothic ProN", "Microsoft YaHei", Georgia, sans-serif;
+    line-height: 1.6;
+  }
+  header {
+    text-align: center;
+    padding: 60px 20px 40px;
+    background: radial-gradient(ellipse at top, #232a35 0%, var(--bg) 70%);
+  }
+  header h1 { font-size: 2.4rem; letter-spacing: 3px; font-weight: 600; }
+  header .en { color: var(--accent); font-size: 1rem; letter-spacing: 6px; text-transform: uppercase; margin-top: 8px; }
+  header .sub { color: var(--muted); margin-top: 14px; font-size: .95rem; max-width: 640px; margin-left: auto; margin-right: auto; }
+  .timeline { max-width: 960px; margin: 0 auto; padding: 40px 20px 80px; position: relative; }
+  .timeline::before {
+    content: ""; position: absolute; left: 30px; top: 0; bottom: 0;
+    width: 2px; background: linear-gradient(var(--line), transparent);
+    opacity: .55;
+  }
+  .era { position: relative; padding-left: 80px; margin-bottom: 80px; }
+  .era::before {
+    content: ""; position: absolute; left: 22px; top: 10px;
+    width: 18px; height: 18px; border-radius: 50%;
+    background: var(--bg); border: 3px solid var(--accent);
+  }
+  .era-years { color: var(--accent); font-size: 1.6rem; font-weight: 700; letter-spacing: 1px; }
+  .era-title { font-size: 1.25rem; font-weight: 600; margin-top: 2px; }
+  .era-label { display: inline-block; margin-top: 8px; padding: 3px 12px; border: 1px solid var(--accent2); border-radius: 20px; font-size: .78rem; color: var(--accent2); letter-spacing: 1px; }
+  .era-desc { color: var(--muted); margin-top: 12px; font-size: .92rem; max-width: 680px; }
+  .musicians { margin-top: 12px; font-size: .85rem; }
+  .musicians span {
+    display: inline-block; background: #232a35; border-radius: 4px;
+    padding: 3px 10px; margin: 3px 4px 0 0; color: #cfd5dd;
+  }
+  .albums { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 22px; }
+  .album { width: 158px; }
+  .cover {
+    width: 158px; height: 158px; border-radius: 6px; overflow: hidden;
+    background: linear-gradient(135deg, #2b3340, #4a3438);
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 6px 18px rgba(0,0,0,.5);
+  }
+  .cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .cover .ph { color: #d3a8a0; font-size: .8rem; text-align: center; padding: 10px; font-style: italic; }
+  .album .artist { font-size: .85rem; margin-top: 8px; font-weight: 700; color: var(--accent); }
+  .album .name { font-size: .82rem; font-weight: 600; }
+  .album .year { font-size: .75rem; color: var(--muted); }
+  .album .note { font-size: .72rem; color: var(--accent2); margin-top: 2px; }
+  footer { text-align: center; color: var(--muted); font-size: .78rem; padding: 30px 20px 50px; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>日本爵士发展史</h1>
+  <div class="en">A History of Japanese Jazz</div>
+  <div class="sub">从大正时代的邮轮乐队到 YouTube 时代的全球复兴——一个世纪的和风爵士之旅。你在 Disk Union 淘碟时遇到的那些日版名盘，很多就诞生于这条时间线上。</div>
+</header>
+
+<div class="timeline">
+
+  <div class="era">
+    <div class="era-years">1920s – 1945</div>
+    <div class="era-title">战前萌芽：舞厅与"敌性音乐"</div>
+    <span class="era-label">大正 – 昭和初期</span>
+    <p class="era-desc">爵士乐随横渡太平洋的邮轮乐队登陆日本，大阪与东京的舞厅（ダンスホール）成为最早的温床。小号手南里文雄被称为"日本的萨奇摩"，曾受 Louis Armstrong 本人赞誉。太平洋战争爆发后，爵士被定为"敌性音乐"遭到禁绝，乐手转入地下。</p>
+    <div class="musicians">
+      <span>南里文雄（小号）</span><span>Hattori Ryoichi 服部良一（作曲）</span><span>各舞厅乐队</span>
+    </div>
+    <div class="albums">
+      <div class="album" data-q="fumio nanri south of the border">
+        <div class="cover"><div class="ph">南里文雄</div></div>
+        <div class="artist">南里文雄</div><div class="name">Dixieland 录音集</div><div class="year">1930s–50s</div>
+        <div class="note">"日本的 Satchmo"</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="era">
+    <div class="era-years">1945 – 1959</div>
+    <div class="era-title">占领期爵士热：从美军基地出发</div>
+    <span class="era-label">战后复兴</span>
+    <p class="era-desc">驻日美军基地和进驻军俱乐部急需乐手，成了整整一代日本爵士人的学校。1953 年，Oscar Peterson 在东京发掘了钢琴手秋吉敏子，把她推荐给制作人 Norman Granz 录音——她随后赴伯克利深造，成为首位在美国立足的日本爵士音乐家。鼓手ジョージ川口领衔的 Big 4 是当时国内最火的组合。</p>
+    <div class="musicians">
+      <span>秋吉敏子（钢琴）</span><span>ジョージ川口（鼓）</span><span>松本英彦（次中音萨克斯）</span><span>中村八大（钢琴）</span>
+    </div>
+    <div class="albums">
+      <div class="album" data-q="toshiko akiyoshi toshiko's piano">
+        <div class="cover"><div class="ph">Toshiko's Piano</div></div>
+        <div class="artist">秋吉敏子</div><div class="name">Toshiko's Piano</div><div class="year">1954 · Norgran</div>
+        <div class="note">Oscar Peterson 节奏组伴奏</div>
+      </div>
+      <div class="album" data-q="george kawaguchi big 4">
+        <div class="cover"><div class="ph">The Big 4</div></div>
+        <div class="artist">ジョージ川口</div><div class="name">Big 4 录音</div><div class="year">1953–</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="era">
+    <div class="era-years">1960s</div>
+    <div class="era-title">本土化觉醒：Funky 热潮与前卫实验</div>
+    <span class="era-label">从模仿到原创</span>
+    <p class="era-desc">Art Blakey 1961 年访日引爆 Funky 热潮，爵士喫茶（Jazz Kissa）在全国遍地开花。白木秀雄五重奏 1965 年登上柏林爵士节，将日本旋律融入硬波普；渡边贞夫从伯克利学成归国，带回最新的语汇；山下洋辅则在六十年代末掀起自由爵士风暴。日本爵士开始寻找自己的声音。</p>
+    <div class="musicians">
+      <span>渡边贞夫（中音萨克斯）</span><span>白木秀雄（鼓）</span><span>日野皓正（小号）</span><span>山下洋辅（钢琴）</span><span>佐藤允彦（钢琴）</span>
+    </div>
+    <div class="albums">
+      <div class="album" data-q="hideo shiraki in fiesta">
+        <div class="cover"><div class="ph">In Fiesta</div></div>
+        <div class="artist">白木秀雄</div><div class="name">In Fiesta</div><div class="year">1961 · Teichiku</div>
+      </div>
+      <div class="album" data-q="terumasa hino hi nology">
+        <div class="cover"><div class="ph">Hi-nology</div></div>
+        <div class="artist">日野皓正</div><div class="name">Hi-nology</div><div class="year">1969 · Columbia</div>
+        <div class="note">日本 Jazz-Rock 里程碑</div>
+      </div>
+      <div class="album" data-q="masahiko satoh palladium">
+        <div class="cover"><div class="ph">Palladium</div></div>
+        <div class="artist">佐藤允彦</div><div class="name">Palladium</div><div class="year">1969 · Express</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="era">
+    <div class="era-years">1970s</div>
+    <div class="era-title">黄金年代：和爵士（Wa-Jazz）与发烧录音</div>
+    <span class="era-label">Three Blind Mice 等本土厂牌</span>
+    <p class="era-desc">日本爵士的巅峰十年。本土厂牌 Three Blind Mice（1970 年创立）以发烧级录音品质留下大量名盘；爵士喫茶数量达到历史顶点。山本刚的《Midnight Sugar》、福居良的《Scenery》——这些当年只在国内流通的唱片，几十年后经 YouTube 算法推荐风靡全球，也正是如今 Disk Union 里最抢手的品类。秋吉敏子的大乐团则在美国屡获 Grammy 提名。</p>
+    <div class="musicians">
+      <span>山本刚（钢琴）</span><span>福居良（钢琴）</span><span>铃木勋（贝斯）</span><span>秋吉敏子 – Lew Tabackin 大乐团</span><span>菊地雅章（钢琴）</span>
+    </div>
+    <div class="albums">
+      <div class="album" data-q="tsuyoshi yamamoto midnight sugar">
+        <div class="cover"><div class="ph">Midnight Sugar</div></div>
+        <div class="artist">山本刚三重奏</div><div class="name">Midnight Sugar</div><div class="year">1974 · Three Blind Mice</div>
+        <div class="note">发烧友试音天碟</div>
+      </div>
+      <div class="album" data-q="ryo fukui scenery">
+        <div class="cover"><div class="ph">Scenery</div></div>
+        <div class="artist">福居良</div><div class="name">Scenery</div><div class="year">1976 · Trio</div>
+        <div class="note">YouTube 时代的全球爆款</div>
+      </div>
+      <div class="album" data-q="toshiko akiyoshi kogun">
+        <div class="cover"><div class="ph">Kogun</div></div>
+        <div class="artist">秋吉敏子 – Lew Tabackin 大乐团</div><div class="name">Kogun</div><div class="year">1974 · RCA</div>
+        <div class="note">融入能乐鼓与日本音阶</div>
+      </div>
+      <div class="album" data-q="isao suzuki blow up">
+        <div class="cover"><div class="ph">Blow Up</div></div>
+        <div class="artist">铃木勋</div><div class="name">Blow Up</div><div class="year">1973 · Three Blind Mice</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="era">
+    <div class="era-years">1980s</div>
+    <div class="era-title">融合时代：Fusion 与都市之声</div>
+    <span class="era-label">泡沫经济的配乐</span>
+    <p class="era-desc">经济腾飞催生了阳光明媚的日式 Fusion：Casiopea 与 T-Square 的精密演奏影响了整个亚洲（也间接塑造了后来的电子游戏配乐美学），高中正义的吉他成为夏天的代名词。渡边贞夫转向流行爵士大获成功；小曾根真被 Gary Burton 发掘，签约 CBS，成为新一代技术派钢琴代表。</p>
+    <div class="musicians">
+      <span>Casiopea</span><span>T-Square</span><span>高中正义（吉他）</span><span>渡边贞夫</span><span>小曾根真（钢琴）</span>
+    </div>
+    <div class="albums">
+      <div class="album" data-q="casiopea mint jams">
+        <div class="cover"><div class="ph">Mint Jams</div></div>
+        <div class="artist">Casiopea</div><div class="name">Mint Jams</div><div class="year">1982 · Alfa</div>
+        <div class="note">日式 Fusion 现场神盘</div>
+      </div>
+      <div class="album" data-q="masayoshi takanaka seychelles">
+        <div class="cover"><div class="ph">Seychelles</div></div>
+        <div class="artist">高中正义</div><div class="name">Seychelles</div><div class="year">1976 · Kitty</div>
+      </div>
+      <div class="album" data-q="sadao watanabe california shower">
+        <div class="cover"><div class="ph">California Shower</div></div>
+        <div class="artist">渡边贞夫</div><div class="name">California Shower</div><div class="year">1978 · Flying Disk</div>
+      </div>
+      <div class="album" data-q="makoto ozone makoto ozone">
+        <div class="cover"><div class="ph">Makoto Ozone</div></div>
+        <div class="artist">小曾根真</div><div class="name">Makoto Ozone</div><div class="year">1984 · CBS</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="era">
+    <div class="era-years">1990s – 现在</div>
+    <div class="era-title">新世代与全球复兴</div>
+    <span class="era-label">Club Jazz · J-Jazz 再发现</span>
+    <p class="era-desc">九十年代东京俱乐部场景孕育出 United Future Organization、Soil &amp; "Pimp" Sessions 等"Club Jazz"势力；上原ひろみ以炫技与热情征服世界，与 Chick Corea 的双钢琴合作成为佳话。与此同时，欧美 DJ 与唱片厂牌（BBE 的 J-Jazz 系列等）系统性重新发掘七十年代和爵士，老唱片价格飞涨——你在 Disk Union 感受到的淘碟热，正是这场全球复兴的现场。</p>
+    <div class="musicians">
+      <span>上原ひろみ（钢琴）</span><span>Soil &amp; "Pimp" Sessions</span><span>United Future Organization</span><span>挾間美帆（作曲/指挥）</span><span>石若骏（鼓）</span>
+    </div>
+    <div class="albums">
+      <div class="album" data-q="hiromi uehara spark">
+        <div class="cover"><div class="ph">Spark</div></div>
+        <div class="artist">上原ひろみ</div><div class="name">Spark</div><div class="year">2016 · Telarc</div>
+      </div>
+      <div class="album" data-q="soil pimp sessions pimp master">
+        <div class="cover"><div class="ph">Pimp Master</div></div>
+        <div class="artist">Soil &amp; "Pimp" Sessions</div><div class="name">Pimp Master</div><div class="year">2005 · Victor</div>
+        <div class="note">自称 "Death Jazz"</div>
+      </div>
+      <div class="album" data-q="miho hazama dancer in nowhere">
+        <div class="cover"><div class="ph">Dancer in Nowhere</div></div>
+        <div class="artist">挾間美帆</div><div class="name">Dancer in Nowhere</div><div class="year">2018 · Sunnyside</div>
+        <div class="note">Grammy 提名</div>
+      </div>
+      <div class="album" data-q="united future organization 3rd perspective">
+        <div class="cover"><div class="ph">3rd Perspective</div></div>
+        <div class="artist">United Future Organization</div><div class="name">3rd Perspective</div><div class="year">1997 · Mercury</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<footer>封面经 iTunes Search API 实时加载；部分早期录音无数字版，显示占位样式。 · 与《爵士黄金年代》《Paul Desmond 生涯时间轴》同系列</footer>
+
+<script>
+(function () {
+  const albums = document.querySelectorAll('.album[data-q]');
+  albums.forEach(el => {
+    const q = el.getAttribute('data-q');
+    const url = 'https://itunes.apple.com/search?media=music&entity=album&limit=5&country=JP&term=' + encodeURIComponent(q);
+    const fallback = 'https://itunes.apple.com/search?media=music&entity=album&limit=5&term=' + encodeURIComponent(q);
+    function tryFetch(u, next) {
+      fetch(u)
+        .then(r => r.json())
+        .then(data => {
+          if (data.results && data.results.length && data.results[0].artworkUrl100) {
+            const img = new Image();
+            img.src = data.results[0].artworkUrl100.replace('100x100', '400x400');
+            img.alt = q;
+            img.onload = () => {
+              const cover = el.querySelector('.cover');
+              cover.innerHTML = '';
+              cover.appendChild(img);
+            };
+          } else if (next) { tryFetch(next, null); }
+        })
+        .catch(() => { if (next) tryFetch(next, null); });
+    }
+    tryFetch(url, fallback);
+  });
+})();
+</script>
+
+</body>
+</html>
