@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paul Desmond 生涯时间轴</title>
+<style>
+  :root {
+    --bg: #14120f;
+    --card: #1f1c17;
+    --line: #c9a35c;
+    --text: #ece5d8;
+    --muted: #a09884;
+    --accent: #c9a35c;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Georgia, sans-serif;
+    line-height: 1.6;
+  }
+  header {
+    text-align: center;
+    padding: 60px 20px 40px;
+    background: radial-gradient(ellipse at top, #2a251c 0%, var(--bg) 70%);
+  }
+  header h1 { font-size: 2.4rem; letter-spacing: 2px; font-weight: 600; }
+  header .en { color: var(--accent); font-size: 1rem; letter-spacing: 6px; text-transform: uppercase; margin-top: 8px; }
+  header .sub { color: var(--muted); margin-top: 14px; font-size: .95rem; max-width: 560px; margin-left: auto; margin-right: auto; }
+  .timeline { max-width: 900px; margin: 0 auto; padding: 40px 20px 80px; position: relative; }
+  .timeline::before {
+    content: ""; position: absolute; left: 30px; top: 0; bottom: 0;
+    width: 2px; background: linear-gradient(var(--line), transparent);
+    opacity: .5;
+  }
+  .era { position: relative; padding-left: 80px; margin-bottom: 70px; }
+  .era::before {
+    content: ""; position: absolute; left: 22px; top: 10px;
+    width: 18px; height: 18px; border-radius: 50%;
+    background: var(--bg); border: 3px solid var(--accent);
+  }
+  .era-years {
+    color: var(--accent); font-size: 1.6rem; font-weight: 700; letter-spacing: 1px;
+  }
+  .era-title { font-size: 1.25rem; font-weight: 600; margin-top: 2px; }
+  .era-label { display: inline-block; margin-top: 8px; padding: 3px 12px; border: 1px solid var(--accent); border-radius: 20px; font-size: .78rem; color: var(--accent); letter-spacing: 1px; }
+  .era-desc { color: var(--muted); margin-top: 12px; font-size: .92rem; max-width: 640px; }
+  .musicians { margin-top: 12px; font-size: .85rem; }
+  .musicians span {
+    display: inline-block; background: #2b261e; border-radius: 4px;
+    padding: 3px 10px; margin: 3px 4px 0 0; color: #d8cdb6;
+  }
+  .albums { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 20px; }
+  .album { width: 150px; }
+  .cover {
+    width: 150px; height: 150px; border-radius: 6px; overflow: hidden;
+    background: linear-gradient(135deg, #33291b, #52422a);
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 6px 18px rgba(0,0,0,.5);
+    position: relative;
+  }
+  .cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .cover .ph {
+    color: #cbb887; font-size: .8rem; text-align: center; padding: 10px; font-style: italic;
+  }
+  .album .name { font-size: .82rem; margin-top: 8px; font-weight: 600; }
+  .album .year { font-size: .75rem; color: var(--muted); }
+  .album .note { font-size: .72rem; color: var(--accent); margin-top: 2px; }
+  footer { text-align: center; color: var(--muted); font-size: .78rem; padding: 30px 20px 50px; }
+  .highlight { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 8px; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>保罗·戴斯蒙德 生涯时间轴</h1>
+  <div class="en">Paul Desmond · 1924 – 1977</div>
+  <div class="sub">"我的音色想听起来像一杯干马提尼。" —— 以唱片公司划分的创作阶段、代表专辑与合作音乐人</div>
+</header>
+
+<div class="timeline">
+
+  <div class="era">
+    <div class="era-years">1951 – 1967</div>
+    <div class="era-title">Dave Brubeck 四重奏时期</div>
+    <span class="era-label">Fantasy → Columbia</span>
+    <p class="era-desc">Desmond 职业生涯的基石。作为四重奏的中音萨克斯手与作曲者，他写下了爵士史上最畅销的单曲《Take Five》。1959 年《Time Out》成为首张销量破百万的爵士专辑。</p>
+    <div class="musicians">
+      <span>Dave Brubeck（钢琴）</span><span>Joe Morello（鼓）</span><span>Eugene Wright（贝斯）</span>
+    </div>
+    <div class="albums">
+      <div class="album" data-q="dave brubeck jazz at oberlin">
+        <div class="cover"><div class="ph">Jazz at Oberlin</div></div>
+        <div class="name">Jazz at Oberlin</div><div class="year">1953 · Fantasy</div>
+      </div>
+      <div class="album" data-q="dave brubeck time out">
+        <div class="cover"><div class="ph">Time Out</div></div>
+        <div class="name">Time Out</div><div class="year">1959 · Columbia</div>
+        <div class="note">含《Take Five》</div>
+      </div>
+      <div class="album" data-q="dave brubeck time further out">
+        <div class="cover"><div class="ph">Time Further Out</div></div>
+        <div class="name">Time Further Out</div><div class="year">1961 · Columbia</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="era">
+    <div class="era-years">1956 – 1959</div>
+    <div class="era-title">早期个人录音</div>
+    <span class="era-label">Fantasy / Warner Bros</span>
+    <p class="era-desc">在 Brubeck 乐队之外的最初尝试。1959 年《First Place Again》首次与吉他手 Jim Hall 合作，确立了日后标志性的"无钢琴四重奏"编制。</p>
+    <div class="musicians">
+      <span>Don Elliott（小号/次中音号）</span><span>Jim Hall（吉他）</span><span>Percy Heath（贝斯）</span>
+    </div>
+    <div class="albums">
+      <div class="album" data-q="paul desmond quartet don elliott">
+        <div class="cover"><div class="ph">Featuring Don Elliott</div></div>
+        <div class="name">The Paul Desmond Quartet featuring Don Elliott</div><div class="year">1956 · Fantasy</div>
+      </div>
+      <div class="album" data-q="paul desmond first place again">
+        <div class="cover"><div class="ph">First Place Again</div></div>
+        <div class="name">First Place Again</div><div class="year">1959 · Warner Bros</div>
+        <div class="note">与 Jim Hall 首次合作</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="era">
+    <div class="era-years">1961 – 1965</div>
+    <div class="era-title">RCA Victor 时期 ★ 你正在听的时期</div>
+    <span class="era-label">RCA Victor</span>
+    <p class="era-desc">与 Jim Hall 搭档的黄金年代：无钢琴编制、凉爽派底色叠加波萨诺瓦热潮。《Take Ten》延续《Take Five》的 5/4 拍传奇，《Bossa Antigua》则是整个时期最松弛统一的一张。</p>
+    <div class="musicians">
+      <span>Jim Hall（吉他）</span><span>Connie Kay（鼓，MJQ）</span><span>Gene Cherico / George Duvivier（贝斯）</span>
+    </div>
+    <div class="albums">
+      <div class="album" data-q="paul desmond desmond blue">
+        <div class="cover"><div class="ph">Desmond Blue</div></div>
+        <div class="name">Desmond Blue</div><div class="year">1962</div>
+        <div class="note">弦乐伴奏</div>
+      </div>
+      <div class="album highlight" data-q="paul desmond take ten">
+        <div class="cover"><div class="ph">Take Ten</div></div>
+        <div class="name">Take Ten</div><div class="year">1963</div>
+        <div class="note">你手上的这张</div>
+      </div>
+      <div class="album" data-q="paul desmond glad to be unhappy">
+        <div class="cover"><div class="ph">Glad to Be Unhappy</div></div>
+        <div class="name">Glad to Be Unhappy</div><div class="year">1964</div>
+      </div>
+      <div class="album highlight" data-q="paul desmond bossa antigua">
+        <div class="cover"><div class="ph">Bossa Antigua</div></div>
+        <div class="name">Bossa Antigua</div><div class="year">1965</div>
+        <div class="note">Disk Union 新收获</div>
+      </div>
+      <div class="album" data-q="paul desmond easy living">
+        <div class="cover"><div class="ph">Easy Living</div></div>
+        <div class="name">Easy Living</div><div class="year">1966</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="era">
+    <div class="era-years">1968 – 1970</div>
+    <div class="era-title">A&amp;M 时期</div>
+    <span class="era-label">A&amp;M / CTI（Creed Taylor 制作）</span>
+    <p class="era-desc">Brubeck 四重奏 1967 年解散后，Desmond 转向制作人 Creed Taylor 麾下，风格更柔和、更具流行质感，并深入巴西音乐（《From the Hot Afternoon》全碟演绎 Milton Nascimento 与 Edu Lobo 的作品）。</p>
+    <div class="musicians">
+      <span>Herbie Hancock（钢琴）</span><span>Ron Carter（贝斯）</span><span>Airto Moreira（打击乐）</span><span>Creed Taylor（制作人）</span>
+    </div>
+    <div class="albums">
+      <div class="album" data-q="paul desmond summertime">
+        <div class="cover"><div class="ph">Summertime</div></div>
+        <div class="name">Summertime</div><div class="year">1969</div>
+      </div>
+      <div class="album" data-q="paul desmond from the hot afternoon">
+        <div class="cover"><div class="ph">From the Hot Afternoon</div></div>
+        <div class="name">From the Hot Afternoon</div><div class="year">1969</div>
+      </div>
+      <div class="album" data-q="paul desmond bridge over troubled water">
+        <div class="cover"><div class="ph">Bridge Over Troubled Water</div></div>
+        <div class="name">Bridge Over Troubled Water</div><div class="year">1970</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="era">
+    <div class="era-years">1973 – 1975</div>
+    <div class="era-title">CTI 时期</div>
+    <span class="era-label">CTI Records</span>
+    <p class="era-desc">在 Creed Taylor 自立门户的 CTI 旗下录音，音色愈发温润内敛。《Pure Desmond》与多伦多吉他手 Ed Bickert 合作，被视为晚期代表作。</p>
+    <div class="musicians">
+      <span>Ed Bickert（吉他）</span><span>Ron Carter（贝斯）</span><span>Bob James（键盘）</span><span>Jack DeJohnette（鼓）</span>
+    </div>
+    <div class="albums">
+      <div class="album" data-q="paul desmond skylark">
+        <div class="cover"><div class="ph">Skylark</div></div>
+        <div class="name">Skylark</div><div class="year">1974</div>
+      </div>
+      <div class="album" data-q="paul desmond pure desmond">
+        <div class="cover"><div class="ph">Pure Desmond</div></div>
+        <div class="name">Pure Desmond</div><div class="year">1975</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="era">
+    <div class="era-years">1974 – 1977</div>
+    <div class="era-title">晚期：多伦多与告别</div>
+    <span class="era-label">Horizon / A&amp;M</span>
+    <p class="era-desc">与 Ed Bickert 领衔的多伦多四重奏合作现场演出，并与 Brubeck 重聚巡演（"Two Generations of Brubeck"）。1977 年 5 月因肺癌去世，享年 52 岁，遗嘱将《Take Five》版税捐给红十字会。</p>
+    <div class="musicians">
+      <span>Ed Bickert（吉他）</span><span>Don Thompson（贝斯）</span><span>Jerry Fuller（鼓）</span><span>Dave Brubeck（重聚）</span>
+    </div>
+    <div class="albums">
+      <div class="album" data-q="paul desmond quartet live">
+        <div class="cover"><div class="ph">Live</div></div>
+        <div class="name">The Paul Desmond Quartet Live</div><div class="year">1976 · Horizon</div>
+      </div>
+      <div class="album" data-q="dave brubeck paul desmond 1975 the duets">
+        <div class="cover"><div class="ph">1975: The Duets</div></div>
+        <div class="name">1975: The Duets（与 Brubeck）</div><div class="year">1975 · Horizon</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<footer>封面图片在打开页面时经 iTunes Search API 实时加载；如网络不可用则显示占位样式。</footer>
+
+<script>
+(function () {
+  const albums = document.querySelectorAll('.album[data-q]');
+  albums.forEach(el => {
+    const q = el.getAttribute('data-q');
+    const url = 'https://itunes.apple.com/search?media=music&entity=album&limit=5&term=' + encodeURIComponent(q);
+    fetch(url)
+      .then(r => r.json())
+      .then(data => {
+        if (!data.results || !data.results.length) return;
+        // 优先选 artistName 含 desmond/brubeck 的结果
+        const best = data.results.find(r => /desmond|brubeck/i.test(r.artistName)) || data.results[0];
+        if (!best.artworkUrl100) return;
+        const img = new Image();
+        img.src = best.artworkUrl100.replace('100x100', '400x400');
+        img.alt = q;
+        img.onload = () => {
+          const cover = el.querySelector('.cover');
+          cover.innerHTML = '';
+          cover.appendChild(img);
+        };
+      })
+      .catch(() => {});
+  });
+})();
+</script>
+
+</body>
+</html>
