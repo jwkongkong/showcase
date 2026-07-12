@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>City Pop 发展史 · 1970s–现在</title>
+<style>
+  :root {
+    --bg: #0d1026;
+    --card: #171b38;
+    --line: #ff7eb6;
+    --text: #ece9f5;
+    --muted: #a5a3bd;
+    --accent: #ff7eb6;
+    --accent2: #6ee7f0;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "PingFang SC", "Hiragino Sans GB", "Hiragino Kaku Gothic ProN", "Microsoft YaHei", Georgia, sans-serif;
+    line-height: 1.85;
+  }
+  header {
+    text-align: center;
+    padding: 64px 24px 44px;
+    background:
+      linear-gradient(180deg, rgba(255,126,182,.12) 0%, rgba(13,16,38,0) 60%),
+      radial-gradient(ellipse at top, #1d2350 0%, var(--bg) 70%);
+  }
+  header h1 {
+    font-size: 2.4rem; letter-spacing: 3px; font-weight: 700;
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  header .en { color: var(--accent2); font-size: .95rem; letter-spacing: 6px; text-transform: uppercase; margin-top: 8px; }
+  header .sub { color: var(--muted); margin-top: 16px; font-size: .95rem; max-width: 620px; margin-left: auto; margin-right: auto; }
+  .timeline { max-width: 760px; margin: 0 auto; padding: 40px 24px 80px; position: relative; }
+  .timeline::before {
+    content: ""; position: absolute; left: 12px; top: 0; bottom: 0;
+    width: 2px; background: linear-gradient(var(--line), var(--accent2), transparent);
+    opacity: .5;
+  }
+  .era { position: relative; padding-left: 44px; margin-bottom: 96px; }
+  .era::before {
+    content: ""; position: absolute; left: 4px; top: 12px;
+    width: 18px; height: 18px; border-radius: 50%;
+    background: var(--bg); border: 3px solid var(--accent);
+  }
+  .era-years { color: var(--accent); font-size: 1.7rem; font-weight: 700; letter-spacing: 1px; }
+  .era-title { font-size: 1.3rem; font-weight: 600; margin-top: 2px; }
+  .era-label { display: inline-block; margin-top: 10px; padding: 3px 12px; border: 1px solid var(--accent2); border-radius: 20px; font-size: .78rem; color: var(--accent2); letter-spacing: 1px; }
+  .era p { color: #d3d1e4; margin-top: 16px; font-size: .96rem; text-align: justify; }
+  .era p .em { color: var(--accent2); }
+  .story {
+    margin-top: 22px; padding: 18px 20px; background: var(--card);
+    border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0;
+  }
+  .story .story-tag { font-size: .75rem; color: var(--accent); letter-spacing: 3px; margin-bottom: 6px; }
+  .story p { margin-top: 6px; font-size: .9rem; color: #c8c6dc; }
+  .musicians { margin-top: 18px; font-size: .85rem; }
+  .musicians span {
+    display: inline-block; background: #20264c; border-radius: 4px;
+    padding: 3px 10px; margin: 3px 4px 0 0; color: #d5d3e8;
+  }
+  .albums { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 24px; }
+  .album { width: 150px; }
+  .cover {
+    width: 150px; height: 150px; border-radius: 6px; overflow: hidden;
+    background: linear-gradient(135deg, #2a3060, #58335c);
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 6px 18px rgba(0,0,0,.5);
+  }
+  .cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .cover .ph { color: #f0b6d3; font-size: .8rem; text-align: center; padding: 10px; font-style: italic; }
+  .album .artist { font-size: .85rem; margin-top: 8px; font-weight: 700; color: var(--accent); line-height: 1.4; }
+  .album .name { font-size: .82rem; font-weight: 600; line-height: 1.4; }
+  .album .year { font-size: .75rem; color: var(--muted); }
+  .album .note { font-size: .72rem; color: var(--accent2); margin-top: 2px; line-height: 1.5; }
+  footer { text-align: center; color: var(--muted); font-size: .78rem; padding: 30px 24px 50px; line-height: 1.8; }
+  @media (max-width: 480px) {
+    header h1 { font-size: 1.9rem; }
+    .era p { font-size: .95rem; }
+    .album { width: calc(50% - 9px); }
+    .cover { width: 100%; height: auto; aspect-ratio: 1; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>City Pop 发展史</h1>
+  <div class="en">City Pop · 1970s – Now</div>
+  <div class="sub">霓虹、海岸公路、卡带随身听——泡沫经济时代的都市之声，以及它在四十年后借算法完成的全球逆袭。</div>
+</header>
+
+<div class="timeline">
+
+  <div class="era">
+    <div class="era-years">1969 – 1975</div>
+    <div class="era-title">前史：一场关于"日语能不能唱摇滚"的争论</div>
+    <span class="era-label">Happy End / Sugar Babe</span>
+    <p>City Pop 的故事，要从一场著名的争论说起。六十年代末的日本摇滚圈有一个共识：摇滚就该用英语唱，日语的音节结构根本"装不进"摇滚的节拍。乐队 <span class="em">Happy End（はっぴいえんど）</span>——细野晴臣、大泷咏一、铃木茂、松本隆四人——偏要反着来。1971 年的《風街ろまん》用慵懒的日语唱着奥运会改造前那个正在消失的东京，"风街"是松本隆为记忆中的城市起的名字。这张专辑赢下了后来被称为"日语摇滚论争"的这场争论：日语不仅能唱摇滚，还能唱出英语给不了的东西。</p>
+    <p>Happy End 只存在了四年，但它的解散像一次恒星爆炸，把成员抛向日本流行乐的各个关键位置：细野晴臣组建顶级录音室班底 Tin Pan Alley、后来创立 YMO；大泷咏一建立 Niagara 厂牌；松本隆成为之后二十年最重要的流行歌词作者。日本流行乐的"人才谱系图"，一大半可以回溯到这支只发过三张专辑的乐队。</p>
+    <p>1973 年，两位二十岁出头的年轻人——山下达郎与大贯妙子——组建乐队 <span class="em">Sugar Babe</span>，签在大泷咏一的 Niagara 旗下。1975 年他们唯一的专辑《SONGS》商业上一败涂地：媒体嫌它"不摇滚也不民谣"，无法归类。但正是这种"无法归类"——都市趣味、精致和声、西海岸律动、对录音质感的偏执——成了日后 City Pop 的全部基因。乐队次年解散，两位主创各自单飞，历史在这里按下了倒计时。</p>
+    <div class="story">
+      <div class="story-tag">幕后故事</div>
+      <p>《SONGS》开场曲《DOWN TOWN》后来成为传世经典，但发行当时电台几乎无人问津。几十年后山下达郎回忆："我们只是想做自己想听的音乐，那种音乐当时的日本没有。"——这句话几乎可以当作整个 City Pop 的墓志铭与出生证明。</p>
+    </div>
+    <div class="musicians">
+      <span>细野晴臣</span><span>大泷咏一</span><span>山下达郎</span><span>大贯妙子</span><span>松本隆（作词）</span>
+    </div>
+    <div class="albums">
+      <div class="album" data-q="happy end kazemachi roman はっぴいえんど 風街ろまん">
+        <div class="cover"><div class="ph">風街ろまん</div></div>
+        <div class="artist">Happy End（はっぴいえんど）</div><div class="name">風街ろまん</div><div class="year">1971 · URC</div>
+        <div class="note">日语摇滚的原点</div>
+      </div>
+      <div class="album" data-q="sugar babe songs シュガーベイブ">
+        <div class="cover"><div class="ph">SONGS</div></div>
+        <div class="artist">Sugar Babe</div><div class="name">SONGS</div><div class="year">1975 · Niagara</div>
+        <div class="note">City Pop 的种子</div>
+      </div>
+      <div class="album" data-q="haruomi hosono tropical dandy 細野晴臣">
+        <div class="cover"><div class="ph">Tropical Dandy</div></div>
+        <div class="artist">细野晴臣</div><div class="name">Tropical Dandy</div><div class="year">1975 · Crown</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="era">
+    <div class="era-years">1976 – 1979</div>
+    <div class="era-title">成形：录音室里的黄金一代</div>
+    <span class="era-label">从 New Music 到 City Music</span>
+    <p>七十年代后半，日本经济起飞的成果开始渗入日常生活：私家车、组合音响、深夜 FM 电台。音乐需要新的场景——不再是民谣的四叠半陋室，而是首都高速的夜景。1976 年荒井由実（Yuming）唱出《中央フリーウェイ》，把高速公路写成了浪漫的意象；乐评人开始用 <span class="em">"City Music"</span> 一词来描述这种以都市生活为舞台的新声音。</p>
+    <p>这种音乐的底气来自一群世界级的录音室乐手。细野晴臣的 Tin Pan Alley 班底、鼓手林立夫、吉他手松原正树——他们让东京录音室的演奏和录音水准第一次真正比肩洛杉矶。1977 年大贯妙子的《SUNSHOWER》是这种实力的集中展示：负责编曲的是尚未成名的<span class="em">坂本龙一</span>，他把复杂的爵士和声织进流行曲式，做出了一张超前于时代十年的专辑——当年销量惨淡，如今是被全球 DJ 采样最多的日本唱片之一。</p>
+    <p>单飞后的山下达郎则在苦斗。《SPACY》（1977）录音精美绝伦却卖不动，他一度靠给别人写歌和唱广告曲维生。但他坚持一个在当时看来近乎偏执的信念：流行乐的每一轨都值得用最高标准去录。这个信念很快就会得到时代的回报——只差一支电视广告的距离。</p>
+    <div class="story">
+      <div class="story-tag">幕后故事</div>
+      <p>《SUNSHOWER》里坂本龙一的电钢琴、山下达郎的和声、林立夫的鼓——这张专辑的参与者名单像一张日本流行乐的"复仇者联盟"集结令。大贯妙子后来说，当时没人觉得在创造历史，"我们只是一群互相帮忙录唱片的朋友"。</p>
+    </div>
+    <div class="musicians">
+      <span>山下达郎</span><span>大贯妙子</span><span>吉田美奈子</span><span>荒井由実（Yuming）</span><span>坂本龙一（编曲）</span>
+    </div>
+    <div class="albums">
+      <div class="album" data-q="taeko onuki sunshower 大貫妙子">
+        <div class="cover"><div class="ph">SUNSHOWER</div></div>
+        <div class="artist">大贯妙子</div><div class="name">SUNSHOWER</div><div class="year">1977 · Panam</div>
+        <div class="note">被采样次数最多的和风名盘之一</div>
+      </div>
+      <div class="album" data-q="tatsuro yamashita spacy 山下達郎">
+        <div class="cover"><div class="ph">SPACY</div></div>
+        <div class="artist">山下达郎</div><div class="name">SPACY</div><div class="year">1977 · RCA</div>
+      </div>
+      <div class="album" data-q="minako yoshida twilight zone 吉田美奈子">
+        <div class="cover"><div class="ph">Twilight Zone</div></div>
+        <div class="artist">吉田美奈子</div><div class="name">TWILIGHT ZONE</div><div class="year">1977 · RCA</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="era">
+    <div class="era-years">1980 – 1984</div>
+    <div class="era-title">黄金期：一支磁带广告点燃的时代</div>
+    <span class="era-label">Niagara / Moon / Air Records</span>
+    <p>转折点是一支卡带广告。1980 年，Maxell 磁带的电视广告选中山下达郎的《RIDE ON TIME》，画面里他站在海边放声高歌——歌曲空降公信榜前三，苦熬多年的完美主义者一夜之间成为巨星。此后他的《FOR YOU》（1982）与永井博画的那张泳池插画封面，共同定义了 City Pop 的视觉与听觉模板：<span class="em">过曝的阳光、海岸公路、开不完的夏天</span>。同年大泷咏一的《A LONG VACATION》狂卖百万，拿下日本唱片大赏——Happy End 的两位老战友，在商业巅峰重逢了。</p>
+    <p>这种音乐与其说是一种风格，不如说是一种生活方式的配乐。泡沫前夜的东京：第一代 Walkman（1979）让音乐变得随身，汽车音响让首都高的夜景有了 BGM，度假广告把冲绳和加州变成了触手可及的梦。唱片公司为此建立了专门的厂牌（山下的 Moon、Air），插画家永井博与铃木英人的封面和音乐一样重要——City Pop 可能是流行乐史上"封面即音乐"的最佳案例。</p>
+    <p>而这个时代最大的玩笑藏在一张 B 面里。1984 年，因结婚半隐退的竹内玛莉亚复出，丈夫山下达郎为她制作了全自作曲专辑《VARIETY》。其中一首讲述都市女性用物质填补失恋的放克舞曲，当时只被当作一首不错的专辑曲——它叫 <span class="em">《Plastic Love》</span>。没有人知道，三十多年后它会成为全世界播放量最高的日本歌曲之一。</p>
+    <div class="story">
+      <div class="story-tag">幕后故事</div>
+      <p>杏里的《CAT'S EYE》（1983）作为同名动画主题曲登顶公信榜——City Pop 与动画的这次联姻意义深远：几十年后，海外年轻人正是顺着动画、游戏的怀旧路径，一路挖回了这些八十年代的日本流行乐。</p>
+    </div>
+    <div class="musicians">
+      <span>山下达郎</span><span>竹内玛莉亚</span><span>大泷咏一</span><span>杏里</span><span>角松敏生</span><span>佐藤博</span>
+    </div>
+    <div class="albums">
+      <div class="album" data-q="eiichi ohtaki a long vacation 大滝詠一">
+        <div class="cover"><div class="ph">A LONG VACATION</div></div>
+        <div class="artist">大泷咏一</div><div class="name">A LONG VACATION</div><div class="year">1981 · Niagara</div>
+        <div class="note">日本唱片大赏 · 百万销量</div>
+      </div>
+      <div class="album" data-q="tatsuro yamashita for you 山下達郎">
+        <div class="cover"><div class="ph">FOR YOU</div></div>
+        <div class="artist">山下达郎</div><div class="name">FOR YOU</div><div class="year">1982 · Air/RCA</div>
+        <div class="note">封面美学代表（永井博绘）</div>
+      </div>
+      <div class="album" data-q="mariya takeuchi variety 竹内まりや">
+        <div class="cover"><div class="ph">VARIETY</div></div>
+        <div class="artist">竹内玛莉亚</div><div class="name">VARIETY</div><div class="year">1984 · Moon</div>
+        <div class="note">收录《Plastic Love》</div>
+      </div>
+      <div class="album" data-q="anri timely 杏里">
+        <div class="cover"><div class="ph">Timely!!</div></div>
+        <div class="artist">杏里</div><div class="name">Timely!!</div><div class="year">1983 · For Life</div>
+        <div class="note">含《CAT'S EYE》</div>
+      </div>
+      <div class="album" data-q="hiroshi sato awakening 佐藤博">
+        <div class="cover"><div class="ph">awakening</div></div>
+        <div class="artist">佐藤博</div><div class="name">awakening</div><div class="year">1982 · Alfa</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="era">
+    <div class="era-years">1985 – 1990s</div>
+    <div class="era-title">后期：度假风、偶像工业与突然的退潮</div>
+    <span class="era-label">泡沫顶点与破裂</span>
+    <p>八十年代后半，City Pop 进化成了一条精密的工业流水线。制作人藤田浩一打造的 <span class="em">Omega Tribe</span> 企划是极致案例：作曲家林哲司批量供曲，主唱可以像零件一样更换（杉山清贵离开后，换上日巴混血的 Carlos Toshiki，企划照常运转），产品是永远阳光的"度假流行"（Resort Pop）。角松敏生则把放克和布吉打磨得越发闪亮，还以制作人身份把 City Pop 的语法注入偶像工业——他给中山美穗写的《You're My Only Shinin' Star》至今仍是日本流行乐的教科书曲目。</p>
+    <p>此时的 City Pop 已经无处不在，也正因如此开始隐形：它不再是一种先锋趣味，而是电视广告、偶像专辑、婚庆酒会的默认背景音。1991 年泡沫经济破裂，都市的乐观主义一夜蒸发；九十年代的年轻人转向 J-Pop 的宏大副歌与涩谷系的唱片宅美学，City Pop 被贴上"泡沫时代的媚俗"标签，成批流入二手店的百元均价箱（ェサ箱，"饲料箱"）——没有人想到，那些箱子日后会变成金矿。</p>
+    <p>但血脉并未断绝。涩谷系的 Pizzicato Five、Flipper's Guitar 们，正是听着这些唱片长大的一代唱片收藏家；他们对"过去的时髦音乐"的考古式引用，为下一次复活预先写好了方法论。</p>
+    <div class="story">
+      <div class="story-tag">幕后故事</div>
+      <p>九十年代末，最早"重新发现" City Pop 的其实是日本国内的 DJ 圈——他们管这批唱片叫"和モノ"（和物，日本本土老唱片）。当时一张山下达郎原盘不过几百日元；如今同一张唱片在 Disk Union 的价格，够买当年一整箱。</p>
+    </div>
+    <div class="musicians">
+      <span>角松敏生</span><span>杉山清贵 &amp; Omega Tribe</span><span>大桥纯子</span><span>菊池桃子</span><span>中山美穗（偶像 City Pop）</span>
+    </div>
+    <div class="albums">
+      <div class="album" data-q="omega tribe kiyotaka sugiyama single's history">
+        <div class="cover"><div class="ph">Omega Tribe</div></div>
+        <div class="artist">杉山清贵 &amp; Omega Tribe</div><div class="name">SINGLE'S HISTORY</div><div class="year">1985 · VAP</div>
+      </div>
+      <div class="album" data-q="toshiki kadomatsu after 5 clash 角松敏生">
+        <div class="cover"><div class="ph">AFTER 5 CLASH</div></div>
+        <div class="artist">角松敏生</div><div class="name">AFTER 5 CLASH</div><div class="year">1984 · Air</div>
+      </div>
+      <div class="album" data-q="junko ohashi magical 大橋純子">
+        <div class="cover"><div class="ph">MAGICAL</div></div>
+        <div class="artist">大桥纯子</div><div class="name">MAGICAL</div><div class="year">1984 · Philips</div>
+        <div class="note">含《テレフォン・ナンバー》</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="era">
+    <div class="era-years">2010s – 现在</div>
+    <div class="era-title">全球复兴：一张 B 面曲的算法奇迹</div>
+    <span class="era-label">Vaporwave → Future Funk → YouTube</span>
+    <p>复活的第一波推手是互联网亚文化。2010 年代初，Vaporwave 音乐人把八九十年代的日本广告、电视声轨切碎降速，做成对消费主义既讽刺又迷恋的音景；随后的 Future Funk 干脆直接采样 City Pop 加快节拍——2013 年，美国制作人 Saint Pepsi 采样《Plastic Love》做出的《Skylar Spence》在 SoundCloud 疯传，把原曲重新送回了人们的视野。</p>
+    <p>决定性的一刻发生在 2017 年：一位用户把《Plastic Love》完整版上传 YouTube，配上摄影师 Alan Levenson 八十年代为竹内玛莉亚拍摄的一张黑白肖像。<span class="em">推荐算法莫名其妙地爱上了它</span>，把它推给全世界数以亿计从未听过日语歌的用户。评论区变成了大型集体乡愁现场——"为什么我会对一个从未经历过的时代感到怀念？"这条评论获得了几十万个赞，也成了整场 City Pop 复兴的核心谜题：它贩卖的是一种"借来的乡愁"。</p>
+    <p>此后的一切顺理成章：竹内玛莉亚方面 2019 年发布官方 MV、2021 年发行 12 寸再版；韩国 DJ Night Tempo 以正规授权的"昭和 Groove"系列让这些老歌登上现代舞池；美国音乐人 Ginger Root 用整张专辑向这种美学致敬；连 The Weeknd 都在 2022 年的《Out of Time》里原样采样了亚兰知子 1983 年的《Midnight Pretenders》。而在东京，Disk Union 和中古唱片店的 City Pop 专区挤满了拿着手机对照歌单的海外淘碟客——四十年前泡沫时代的配乐，成了这个时代最全球化的日本声音。</p>
+    <div class="story">
+      <div class="story-tag">幕后故事</div>
+      <p>面对突如其来的世界性走红，竹内玛莉亚的反应非常"City Pop"：她说很高兴，但也困惑——"这首歌讲的明明是都市生活的空虚。"或许正是这种藏在阳光旋律下的淡淡失落，让四十年后刷着手机的年轻人听出了共鸣。</p>
+    </div>
+    <div class="musicians">
+      <span>Night Tempo</span><span>Saint Pepsi / Skylar Spence</span><span>Suchmos</span><span>Ginger Root</span><span>竹内玛莉亚（再走红）</span>
+    </div>
+    <div class="albums">
+      <div class="album" data-q="mariya takeuchi plastic love">
+        <div class="cover"><div class="ph">Plastic Love</div></div>
+        <div class="artist">竹内玛莉亚</div><div class="name">Plastic Love（12" 再发行）</div><div class="year">2021 · Moon</div>
+        <div class="note">复兴运动的图腾</div>
+      </div>
+      <div class="album" data-q="night tempo ladies in the city">
+        <div class="cover"><div class="ph">Ladies In The City</div></div>
+        <div class="artist">Night Tempo</div><div class="name">Ladies In The City</div><div class="year">2021 · avex</div>
+      </div>
+      <div class="album" data-q="suchmos the kids">
+        <div class="cover"><div class="ph">THE KIDS</div></div>
+        <div class="artist">Suchmos</div><div class="name">THE KIDS</div><div class="year">2017 · Space Shower</div>
+      </div>
+      <div class="album" data-q="ginger root nisemono">
+        <div class="cover"><div class="ph">Nisemono</div></div>
+        <div class="artist">Ginger Root</div><div class="name">Nisemono</div><div class="year">2022 · Ghostly</div>
+        <div class="note">美国人的 City Pop 情书</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<footer>封面经 iTunes Search API 实时加载；山下达郎等部分艺术家无数字版权，显示占位样式。<br>与《日本爵士发展史》《爵士黄金年代》《Paul Desmond 生涯时间轴》同系列</footer>
+
+<script>
+(function () {
+  const albums = document.querySelectorAll('.album[data-q]');
+  albums.forEach(el => {
+    const q = el.getAttribute('data-q');
+    const url = 'https://itunes.apple.com/search?media=music&entity=album&limit=5&country=JP&term=' + encodeURIComponent(q);
+    const fallback = 'https://itunes.apple.com/search?media=music&entity=album&limit=5&term=' + encodeURIComponent(q);
+    function tryFetch(u, next) {
+      fetch(u)
+        .then(r => r.json())
+        .then(data => {
+          if (data.results && data.results.length && data.results[0].artworkUrl100) {
+            const img = new Image();
+            img.src = data.results[0].artworkUrl100.replace('100x100', '400x400');
+            img.alt = q;
+            img.onload = () => {
+              const cover = el.querySelector('.cover');
+              cover.innerHTML = '';
+              cover.appendChild(img);
+            };
+          } else if (next) { tryFetch(next, null); }
+        })
+        .catch(() => { if (next) tryFetch(next, null); });
+    }
+    tryFetch(url, fallback);
+  });
+})();
+</script>
+
+</body>
+</html>

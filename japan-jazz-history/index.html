@@ -10,7 +10,7 @@
     --card: #1a1f27;
     --line: #b0413e;
     --text: #e9e6df;
-    --muted: #9aa0a8;
+    --muted: #a8adb5;
     --accent: #d05a50;
     --accent2: #c9a35c;
   }
@@ -19,52 +19,65 @@
     background: var(--bg);
     color: var(--text);
     font-family: "PingFang SC", "Hiragino Sans GB", "Hiragino Kaku Gothic ProN", "Microsoft YaHei", Georgia, sans-serif;
-    line-height: 1.6;
+    line-height: 1.85;
   }
   header {
     text-align: center;
-    padding: 60px 20px 40px;
+    padding: 64px 24px 44px;
     background: radial-gradient(ellipse at top, #232a35 0%, var(--bg) 70%);
   }
-  header h1 { font-size: 2.4rem; letter-spacing: 3px; font-weight: 600; }
-  header .en { color: var(--accent); font-size: 1rem; letter-spacing: 6px; text-transform: uppercase; margin-top: 8px; }
-  header .sub { color: var(--muted); margin-top: 14px; font-size: .95rem; max-width: 640px; margin-left: auto; margin-right: auto; }
-  .timeline { max-width: 960px; margin: 0 auto; padding: 40px 20px 80px; position: relative; }
+  header h1 { font-size: 2.3rem; letter-spacing: 3px; font-weight: 600; }
+  header .en { color: var(--accent); font-size: .95rem; letter-spacing: 6px; text-transform: uppercase; margin-top: 8px; }
+  header .sub { color: var(--muted); margin-top: 16px; font-size: .95rem; max-width: 620px; margin-left: auto; margin-right: auto; }
+  .timeline { max-width: 760px; margin: 0 auto; padding: 40px 24px 80px; position: relative; }
   .timeline::before {
-    content: ""; position: absolute; left: 30px; top: 0; bottom: 0;
+    content: ""; position: absolute; left: 12px; top: 0; bottom: 0;
     width: 2px; background: linear-gradient(var(--line), transparent);
-    opacity: .55;
+    opacity: .5;
   }
-  .era { position: relative; padding-left: 80px; margin-bottom: 80px; }
+  .era { position: relative; padding-left: 44px; margin-bottom: 96px; }
   .era::before {
-    content: ""; position: absolute; left: 22px; top: 10px;
+    content: ""; position: absolute; left: 4px; top: 12px;
     width: 18px; height: 18px; border-radius: 50%;
     background: var(--bg); border: 3px solid var(--accent);
   }
-  .era-years { color: var(--accent); font-size: 1.6rem; font-weight: 700; letter-spacing: 1px; }
-  .era-title { font-size: 1.25rem; font-weight: 600; margin-top: 2px; }
-  .era-label { display: inline-block; margin-top: 8px; padding: 3px 12px; border: 1px solid var(--accent2); border-radius: 20px; font-size: .78rem; color: var(--accent2); letter-spacing: 1px; }
-  .era-desc { color: var(--muted); margin-top: 12px; font-size: .92rem; max-width: 680px; }
-  .musicians { margin-top: 12px; font-size: .85rem; }
+  .era-years { color: var(--accent); font-size: 1.7rem; font-weight: 700; letter-spacing: 1px; }
+  .era-title { font-size: 1.3rem; font-weight: 600; margin-top: 2px; }
+  .era-label { display: inline-block; margin-top: 10px; padding: 3px 12px; border: 1px solid var(--accent2); border-radius: 20px; font-size: .78rem; color: var(--accent2); letter-spacing: 1px; }
+  .era p { color: #cfd2d8; margin-top: 16px; font-size: .96rem; text-align: justify; }
+  .era p .em { color: var(--accent2); }
+  .story {
+    margin-top: 22px; padding: 18px 20px; background: var(--card);
+    border-left: 3px solid var(--accent2); border-radius: 0 8px 8px 0;
+  }
+  .story .story-tag { font-size: .75rem; color: var(--accent2); letter-spacing: 3px; margin-bottom: 6px; }
+  .story p { margin-top: 6px; font-size: .9rem; color: #c4c8cf; }
+  .musicians { margin-top: 18px; font-size: .85rem; }
   .musicians span {
     display: inline-block; background: #232a35; border-radius: 4px;
     padding: 3px 10px; margin: 3px 4px 0 0; color: #cfd5dd;
   }
-  .albums { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 22px; }
-  .album { width: 158px; }
+  .albums { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 24px; }
+  .album { width: 150px; }
   .cover {
-    width: 158px; height: 158px; border-radius: 6px; overflow: hidden;
+    width: 150px; height: 150px; border-radius: 6px; overflow: hidden;
     background: linear-gradient(135deg, #2b3340, #4a3438);
     display: flex; align-items: center; justify-content: center;
     box-shadow: 0 6px 18px rgba(0,0,0,.5);
   }
   .cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .cover .ph { color: #d3a8a0; font-size: .8rem; text-align: center; padding: 10px; font-style: italic; }
-  .album .artist { font-size: .85rem; margin-top: 8px; font-weight: 700; color: var(--accent); }
-  .album .name { font-size: .82rem; font-weight: 600; }
+  .album .artist { font-size: .85rem; margin-top: 8px; font-weight: 700; color: var(--accent); line-height: 1.4; }
+  .album .name { font-size: .82rem; font-weight: 600; line-height: 1.4; }
   .album .year { font-size: .75rem; color: var(--muted); }
-  .album .note { font-size: .72rem; color: var(--accent2); margin-top: 2px; }
-  footer { text-align: center; color: var(--muted); font-size: .78rem; padding: 30px 20px 50px; }
+  .album .note { font-size: .72rem; color: var(--accent2); margin-top: 2px; line-height: 1.5; }
+  footer { text-align: center; color: var(--muted); font-size: .78rem; padding: 30px 24px 50px; line-height: 1.8; }
+  @media (max-width: 480px) {
+    header h1 { font-size: 1.8rem; }
+    .era p { font-size: .95rem; }
+    .album { width: calc(50% - 9px); }
+    .cover { width: 100%; height: auto; aspect-ratio: 1; }
+  }
 </style>
 </head>
 <body>
@@ -79,11 +92,17 @@
 
   <div class="era">
     <div class="era-years">1920s – 1945</div>
-    <div class="era-title">战前萌芽：舞厅与"敌性音乐"</div>
+    <div class="era-title">战前萌芽：舞厅、道顿堀与"敌性音乐"</div>
     <span class="era-label">大正 – 昭和初期</span>
-    <p class="era-desc">爵士乐随横渡太平洋的邮轮乐队登陆日本，大阪与东京的舞厅（ダンスホール）成为最早的温床。小号手南里文雄被称为"日本的萨奇摩"，曾受 Louis Armstrong 本人赞誉。太平洋战争爆发后，爵士被定为"敌性音乐"遭到禁绝，乐手转入地下。</p>
+    <p>爵士乐来到日本的路线颇为浪漫：二十年代往返于旧金山、上海与横滨之间的豪华邮轮上，船载乐队需要日本乐手，而他们在航程和停靠港学会了这种全新的美国音乐。菲律宾乐手是最早的老师——当时的马尼拉是亚洲爵士的中转站，大量菲律宾乐团受雇于日本的舞厅，日本乐手就在他们身边偷师。</p>
+    <p>1923 年关东大地震摧毁东京后，娱乐业整体西迁，<span class="em">大阪的道顿堀</span>一跃成为"东方爵士之都"，河岸两侧舞厅林立，"道顿堀爵士"成为一个专有名词。三十年代，小号手南里文雄已经能与来访的美国乐手同台竞技；作曲家服部良一则把布鲁斯揉进流行歌谣，写出《别れのブルース》这样的畅销曲——爵士开始渗入日本流行乐的血液。</p>
+    <p>好景不长。随着战争阴云逼近，爵士乐作为"敌国音乐"被逐步限制，1943 年被彻底禁止，官方甚至发布过"应予废弃的美英音乐唱片名单"。乐手们有的转入伪装成"轻音乐"的乐团糊口，有的远走上海租界继续演出——那里成了战时亚洲爵士乐手最后的避风港。</p>
+    <div class="story">
+      <div class="story-tag">幕后故事</div>
+      <p>南里文雄 1929 年远赴上海，在传奇的百乐门等场所与美国乐手同台，被称为"日本的萨奇摩（Satchmo）"。据说 Louis Armstrong 本人听过他的演奏后赠予他一支小号——这段轶事真伪难考，但足见他在当时亚洲乐坛的地位。战后他重返舞台，一直吹到 1975 年去世前夕。</p>
+    </div>
     <div class="musicians">
-      <span>南里文雄（小号）</span><span>Hattori Ryoichi 服部良一（作曲）</span><span>各舞厅乐队</span>
+      <span>南里文雄（小号）</span><span>服部良一（作曲）</span><span>道顿堀各舞厅乐团</span>
     </div>
     <div class="albums">
       <div class="album" data-q="fumio nanri south of the border">
@@ -96,9 +115,15 @@
 
   <div class="era">
     <div class="era-years">1945 – 1959</div>
-    <div class="era-title">占领期爵士热：从美军基地出发</div>
+    <div class="era-title">占领期爵士热：美军基地是最好的学校</div>
     <span class="era-label">战后复兴</span>
-    <p class="era-desc">驻日美军基地和进驻军俱乐部急需乐手，成了整整一代日本爵士人的学校。1953 年，Oscar Peterson 在东京发掘了钢琴手秋吉敏子，把她推荐给制作人 Norman Granz 录音——她随后赴伯克利深造，成为首位在美国立足的日本爵士音乐家。鼓手ジョージ川口领衔的 Big 4 是当时国内最火的组合。</p>
+    <p>1945 年 8 月战争结束，被禁绝的爵士乐几乎在一夜之间复活。驻日美军在全国设立了数百个基地和俱乐部，急需现场乐队，而愿意付的报酬高得惊人——顶尖乐手一晚的收入可以超过普通职员一个月的工资。在物资匮乏的废墟年代，"去基地演奏"成了无数音乐青年的出路，也成了他们的音乐学院：没有教材，就守着美军广播 AFN 记谱，一张流入市面的 V-Disc 唱片会被翻录传抄到磨损为止。</p>
+    <p>五十年代初，日本本土的爵士明星开始出现。鼓手ジョージ川口领衔的 <span class="em">Big 4</span>（与钢琴手中村八大、萨克斯手松本英彦、贝斯手小野满）是第一个具有偶像效应的日本爵士组合，所到之处万人空巷，甚至需要警察维持秩序——那是日本历史上第一次"爵士热"（ジャズブーム）。</p>
+    <p>而这个时期最重要的事件发生在银座的一家夜总会里。1953 年，随"Jazz at the Philharmonic"巡演访日的钢琴巨匠 Oscar Peterson 在那里听到一位娇小的日本女钢琴手弹出地道的 Bud Powell 风格，大为震惊，当即引荐给制作人 Norman Granz。几天后，<span class="em">秋吉敏子</span>用 Peterson 自己的节奏组（Ray Brown、Herb Ellis、J.C. Heard）录下了《Toshiko's Piano》；三年后她进入伯克利音乐学院，成为该校第一位日本学生——日本爵士第一次真正走出国门。</p>
+    <div class="story">
+      <div class="story-tag">幕后故事</div>
+      <p>秋吉敏子出生于中国大连（当时的满洲），战后随家人被遣返回日本，家产尽失。十六岁的她在别府的舞厅找到一份钢琴伴奏工作养家，从此走上爵士之路。从难民少女到后来 14 次 Grammy 提名的大乐团领袖，她的人生几乎就是日本爵士史本身。</p>
+    </div>
     <div class="musicians">
       <span>秋吉敏子（钢琴）</span><span>ジョージ川口（鼓）</span><span>松本英彦（次中音萨克斯）</span><span>中村八大（钢琴）</span>
     </div>
@@ -111,15 +136,22 @@
       <div class="album" data-q="george kawaguchi big 4">
         <div class="cover"><div class="ph">The Big 4</div></div>
         <div class="artist">ジョージ川口</div><div class="name">Big 4 录音</div><div class="year">1953–</div>
+        <div class="note">日本第一次爵士热的主角</div>
       </div>
     </div>
   </div>
 
   <div class="era">
     <div class="era-years">1960s</div>
-    <div class="era-title">本土化觉醒：Funky 热潮与前卫实验</div>
+    <div class="era-title">本土化觉醒：Funky 热潮、爵士喫茶与新宿的自由爵士</div>
     <span class="era-label">从模仿到原创</span>
-    <p class="era-desc">Art Blakey 1961 年访日引爆 Funky 热潮，爵士喫茶（Jazz Kissa）在全国遍地开花。白木秀雄五重奏 1965 年登上柏林爵士节，将日本旋律融入硬波普；渡边贞夫从伯克利学成归国，带回最新的语汇；山下洋辅则在六十年代末掀起自由爵士风暴。日本爵士开始寻找自己的声音。</p>
+    <p>1961 年 1 月，Art Blakey 与 Jazz Messengers 首次访日，引发的狂热难以想象：唱片公司加班加点压制《Moanin'》，连荞麦面店的收音机里都在放那段著名的钢琴前奏——当时的媒体戏称"连荞麦面店都在 Moanin'"。这场巡演点燃了席卷全国的 <span class="em">Funky 热潮</span>，也让"现场看真正的美国爵士"第一次成为日本都市生活的一部分。</p>
+    <p>支撑这种热情的，是一种日本独有的空间：<span class="em">爵士喫茶（Jazz Kissa）</span>。进口唱片贵得离谱、家用音响尚未普及，于是人们花一杯咖啡的钱，去配备巨大 JBL 或 Altec 音箱的咖啡店里听最新的美国唱片。许多店内禁止交谈，客人正襟危坐，像听古典音乐会一样听 Coltrane——这种近乎仪式的聆听文化，塑造了日本乐迷对音质和唱片版本的执念，也是今天 Disk Union 文化的精神源头。</p>
+    <p>与此同时，日本乐手开始追问：模仿美国之外，"日本的爵士"应该是什么？鼓手白木秀雄的五重奏 1965 年登上柏林爵士节，在硬波普中织入日本旋律与太鼓元素，技惊四座；同年，<span class="em">渡边贞夫</span>从伯克利学成归国，带回系统的现代爵士理论与方兴未艾的波萨诺瓦，开班授课，几乎教出了下一代的半壁江山。而在六十年代末骚动的新宿，钢琴手山下洋辅组成三重奏，以撞琴般的全身演奏掀起自由爵士风暴——1969 年他们甚至在被学生封锁的早稻田大学礼堂里演出，钢琴声与场外的对峙声混作一团，成为时代的注脚。</p>
+    <div class="story">
+      <div class="story-tag">幕后故事</div>
+      <p>爵士喫茶在鼎盛期全日本超过五百家。作家村上春树开小说店之前，经营的正是一家爵士喫茶"Peter Cat"。他后来说，自己写作的节奏感全部来自爵士——"我的文体，是从查理·帕克和菲茨杰拉德那里学来的。"</p>
+    </div>
     <div class="musicians">
       <span>渡边贞夫（中音萨克斯）</span><span>白木秀雄（鼓）</span><span>日野皓正（小号）</span><span>山下洋辅（钢琴）</span><span>佐藤允彦（钢琴）</span>
     </div>
@@ -142,9 +174,15 @@
 
   <div class="era">
     <div class="era-years">1970s</div>
-    <div class="era-title">黄金年代：和爵士（Wa-Jazz）与发烧录音</div>
+    <div class="era-title">黄金年代：和爵士（Wa-Jazz）与发烧录音的诞生</div>
     <span class="era-label">Three Blind Mice 等本土厂牌</span>
-    <p class="era-desc">日本爵士的巅峰十年。本土厂牌 Three Blind Mice（1970 年创立）以发烧级录音品质留下大量名盘；爵士喫茶数量达到历史顶点。山本刚的《Midnight Sugar》、福居良的《Scenery》——这些当年只在国内流通的唱片，几十年后经 YouTube 算法推荐风靡全球，也正是如今 Disk Union 里最抢手的品类。秋吉敏子的大乐团则在美国屡获 Grammy 提名。</p>
+    <p>七十年代，日本爵士终于拥有了完全属于自己的生态。1970 年，制作人藤井武创立厂牌 <span class="em">Three Blind Mice（TBM）</span>，理念简单而激进：只录日本乐手，并把录音品质做到极限。TBM 的唱片以近乎偏执的方式追求钢琴的颗粒感与贝斯的重量感，山本刚三重奏的《Midnight Sugar》成为传世的"试音天碟"——很多人买它不是为了听爵士，而是为了考验自己的音响。这种"录音本身就是艺术"的理念，日后深刻影响了整个日本唱片工业。</p>
+    <p>同一时期，爵士喫茶数量达到历史顶点，全国以千计。在远离东京的札幌，一位 22 岁才开始自学钢琴的青年福居良，靠在喫茶店和酒吧的驻场磨出一手深受 Bill Evans 影响的抒情语汇，1976 年录下《Scenery》。这张当年只在小圈子流通的唱片，四十年后会被 YouTube 的推荐算法送到全世界年轻人耳边，成为播放量以千万计的"网红爵士"——但那是后话了。</p>
+    <p>大洋彼岸，移居美国的日本乐手也迎来收获期。秋吉敏子与丈夫 Lew Tabackin 在洛杉矶组建大乐团，1974 年的《Kogun》灵感来自在菲律宾丛林潜伏三十年才投降的日本士兵小野田宽郎："孤军"。她把能乐的鼓与笛、日本音阶写进大乐团编制，评论界惊呼这是 Ellington 之后大乐团写作最重要的新声音。菊地雅章、日野皓正则先后移居纽约，直接跳进美国爵士的最前线。<span class="em">"和爵士"（Wa-Jazz）</span>——有着日本自己的语法的爵士——在这十年真正成形。</p>
+    <div class="story">
+      <div class="story-tag">幕后故事</div>
+      <p>福居良生前一直在札幌经营小小的爵士酒吧"Slowboat"，几乎不为国外所知。2015 年前后，《Scenery》的全碟视频在 YouTube 上被算法疯狂推荐，评论区挤满各国语言的惊叹。2016 年 3 月福居良去世；此后他的原版黑胶价格翻了几十倍，成为 Disk Union 橱窗里的常客——他本人没能看到这场迟到的世界性走红的全貌。</p>
+    </div>
     <div class="musicians">
       <span>山本刚（钢琴）</span><span>福居良（钢琴）</span><span>铃木勋（贝斯）</span><span>秋吉敏子 – Lew Tabackin 大乐团</span><span>菊地雅章（钢琴）</span>
     </div>
@@ -173,9 +211,15 @@
 
   <div class="era">
     <div class="era-years">1980s</div>
-    <div class="era-title">融合时代：Fusion 与都市之声</div>
+    <div class="era-title">融合时代：Fusion、泡沫经济与都市之声</div>
     <span class="era-label">泡沫经济的配乐</span>
-    <p class="era-desc">经济腾飞催生了阳光明媚的日式 Fusion：Casiopea 与 T-Square 的精密演奏影响了整个亚洲（也间接塑造了后来的电子游戏配乐美学），高中正义的吉他成为夏天的代名词。渡边贞夫转向流行爵士大获成功；小曾根真被 Gary Burton 发掘，签约 CBS，成为新一代技术派钢琴代表。</p>
+    <p>八十年代的日本有钱、乐观、彻夜通明，音乐也随之变得明亮流畅。<span class="em">Casiopea</span> 与 <span class="em">T-Square</span> 把 Fusion 打磨成一种精密的工艺品：复杂的和声与节拍，被演奏得像跑车引擎一样顺滑。1982 年 Casiopea 的现场专辑《Mint Jams》录得干净到不像现场，成为整个亚洲乐手的技术教科书；这种明快精准的器乐美学，后来直接流进了日本电子游戏配乐的血管——你在赛车游戏和格斗游戏里听到的那种音乐，祖先就在这里。</p>
+    <p>高中正义的吉他则是另一种八十年代：热带、海岸、假日。他的音乐几乎就是为兜风和度假广告而生，与同时期的 City Pop 共享同一片阳光。前辈渡边贞夫也在此时迎来商业上的最高峰——与 Dave Grusin 合作的《California Shower》轻盈跳跃，电台节目和广告让他成为家喻户晓的国民音乐家，也引来"背叛纯正爵士"的争议。纯正与流行之争，在哪个国家的爵士史里都不会缺席。</p>
+    <p>技术派的传承也没有断线。神户出身的钢琴少年小曾根真在伯克利被振动琴大师 Gary Burton 相中，毕业即签约 CBS 发行同名专辑，成为第一位与美国主流厂牌签约的日本爵士钢琴家。与此同时，家用音响的普及让爵士喫茶开始退潮——人们不再需要去咖啡店听唱片了，一个时代悄悄合上了门。</p>
+    <div class="story">
+      <div class="story-tag">幕后故事</div>
+      <p>Casiopea 的《Mint Jams》虽是现场录音，却几乎听不到观众声——乐队要求观众安静聆听，只在曲间鼓掌，然后在后期把掌声也处理得干干净净。这种"比录音室还完美的现场"，正是八十年代日本对"完成度"的极致追求的缩影。</p>
+    </div>
     <div class="musicians">
       <span>Casiopea</span><span>T-Square</span><span>高中正义（吉他）</span><span>渡边贞夫</span><span>小曾根真（钢琴）</span>
     </div>
@@ -202,9 +246,15 @@
 
   <div class="era">
     <div class="era-years">1990s – 现在</div>
-    <div class="era-title">新世代与全球复兴</div>
+    <div class="era-title">新世代与全球复兴：从涩谷俱乐部到 YouTube 算法</div>
     <span class="era-label">Club Jazz · J-Jazz 再发现</span>
-    <p class="era-desc">九十年代东京俱乐部场景孕育出 United Future Organization、Soil &amp; "Pimp" Sessions 等"Club Jazz"势力；上原ひろみ以炫技与热情征服世界，与 Chick Corea 的双钢琴合作成为佳话。与此同时，欧美 DJ 与唱片厂牌（BBE 的 J-Jazz 系列等）系统性重新发掘七十年代和爵士，老唱片价格飞涨——你在 Disk Union 感受到的淘碟热，正是这场全球复兴的现场。</p>
+    <p>九十年代，爵士在日本换了一个入口：不再是喫茶店的音箱，而是涩谷的 DJ 台。United Future Organization、Kyoto Jazz Massive 等组合把爵士唱片当作舞池素材重新剪裁，"Club Jazz / 涩谷系爵士"让年轻人在跳舞时重新发现了 Blue Note 和 TBM。千禧年后，自称"Death Jazz"的 <span class="em">Soil &amp; "Pimp" Sessions</span> 把爵士演成朋克现场，证明这种音乐在俱乐部时代依然可以狂野。</p>
+    <p>真正的巨星出现在 2003 年。静冈出身的上原ひろみ（Hiromi）以火山爆发般的技巧和毫不掩饰的快乐征服世界——她十七岁时在东京被 Chick Corea 当场邀请同台，后来两人的双钢琴专辑成为佳话。作曲家挾間美帆则走的是另一条路：以"爵士室内乐"编制写作，获《DownBeat》"未来 25 位爵士人物"提名与两次 Grammy 提名，如今已是丹麦广播大乐团的首席指挥。日本爵士不再需要"走出去"——它已经身处世界舞台的中央。</p>
+    <p>而历史也在此完成了一个奇妙的闭环：2010 年代中期起，欧美 DJ 与厂牌开始系统性发掘七十年代的和爵士，BBE 的《J Jazz》系列合辑让 TBM 时代的录音重见天日；《Scenery》们在 YouTube 上被算法推向千万听众，老唱片价格飞涨。2023 年，爵士题材动画电影《蓝色巨星》（BLUE GIANT，配乐正是上原ひろみ）在全球热映，又一代年轻人因此走进爵士酒吧。你在 Disk Union 里与那些日版老盘的相遇，正是这场跨越半个世纪的回响的一部分。</p>
+    <div class="story">
+      <div class="story-tag">幕后故事</div>
+      <p>上原ひろみ在伯克利的学费一度难以为继，是 Ahmad Jamal 听过她的演奏后亲自担保引荐，她的毕业作品直接变成了出道专辑《Another Mind》。多年后她说：每次上台前依然紧张，解决办法是"把紧张弹进琴里"。</p>
+    </div>
     <div class="musicians">
       <span>上原ひろみ（钢琴）</span><span>Soil &amp; "Pimp" Sessions</span><span>United Future Organization</span><span>挾間美帆（作曲/指挥）</span><span>石若骏（鼓）</span>
     </div>
@@ -232,7 +282,7 @@
 
 </div>
 
-<footer>封面经 iTunes Search API 实时加载；部分早期录音无数字版，显示占位样式。 · 与《爵士黄金年代》《Paul Desmond 生涯时间轴》同系列</footer>
+<footer>封面经 iTunes Search API 实时加载；部分早期录音无数字版，显示占位样式。<br>与《爵士黄金年代》《Paul Desmond 生涯时间轴》《City Pop 发展史》同系列</footer>
 
 <script>
 (function () {
