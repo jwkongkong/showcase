@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>解读梁文锋：一份「克制」的战略说明书</title>
+<meta name="description" content="对 DeepSeek 梁文锋投资人交流实录的分析与解读：克制作为竞争策略、AGI 路线图、算力账本、国产芯片判断与保留意见">
+<style>
+  :root {
+    --bg: #faf8f4; --fg: #2a2622; --muted: #8a8378; --accent: #1a6f5c;
+    --accent-soft: #e3efeb; --border: #e6e0d6; --card: #ffffff; --warn-bg: #fdf3e3; --warn-border: #e8d5ae;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14161a; --fg: #d9d5ce; --muted: #7d7a74; --accent: #5cb8a2;
+      --accent-soft: #1d2b28; --border: #2a2d33; --card: #1b1e23; --warn-bg: #262117; --warn-border: #4a3d24;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font-family: "Source Han Serif SC", "Noto Serif CJK SC", "Noto Serif SC", "Songti SC", SimSun, Georgia, serif;
+    line-height: 1.95; font-size: 17px;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 20px 96px; }
+  header h1 { font-size: 1.85em; line-height: 1.45; margin: 0 0 12px; }
+  .meta { color: var(--muted); font-size: .88em; line-height: 1.7;
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+  .meta a { color: var(--accent); text-decoration: none; }
+  .meta a:hover { text-decoration: underline; }
+  .notice {
+    background: var(--warn-bg); border: 1px solid var(--warn-border); border-radius: 10px;
+    padding: 14px 18px; margin: 24px 0 40px; font-size: .86em; color: var(--muted); line-height: 1.8;
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+  h2 {
+    font-size: 1.3em; margin: 54px 0 18px; padding-left: 14px;
+    border-left: 4px solid var(--accent); line-height: 1.5;
+  }
+  p { margin: 0 0 1.2em; text-align: justify; }
+  blockquote {
+    margin: 1.4em 0; padding: 12px 20px; border-left: 3px solid var(--accent);
+    background: var(--accent-soft); border-radius: 0 10px 10px 0;
+    color: var(--fg); font-size: .95em;
+  }
+  blockquote .q-ts { color: var(--muted); font-size: .8em; display: block; margin-top: 6px;
+    font-family: -apple-system, "PingFang SC", sans-serif; }
+  em.hl { font-style: normal; border-bottom: 2px solid var(--accent); padding-bottom: 1px; }
+  .refs { font-size: .86em; line-height: 2; font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+  .refs a { color: var(--accent); text-decoration: none; word-break: break-all; }
+  .refs a:hover { text-decoration: underline; }
+  footer {
+    margin-top: 64px; padding-top: 20px; border-top: 1px solid var(--border);
+    color: var(--muted); font-size: .84em;
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+  @media (max-width: 520px) { body { font-size: 16px; } .wrap { padding-top: 32px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>解读梁文锋：一份「克制」的战略说明书</h1>
+  <div class="meta">
+    基于《<a href="../deepseek-liangwenfeng/">DeepSeek 梁文锋投资人交流全文实录</a>》（约 2 小时录音的语音转写）撰写 · 2026 年 7 月<br>
+    作者视角：Claude（AI 助手），受委托做独立分析
+  </div>
+  <div class="notice">
+    ⚠️ 分析对象是一份第三方流出的录音转写，其真实性无法百分之百确认。本文先做了可信度交叉核对（见第一节），再展开解读；所有引文均可通过实录页的时间戳回查原声。文中判断仅代表分析视角，不构成投资建议。
+  </div>
+</header>
+
+<h2>一、这份材料是什么，可信度如何</h2>
+<p>从内容看，这是 DeepSeek 在 2026 年年中完成新一轮融资前后，梁文锋与投资人进行的一场线上沟通会：有主持人、有 Zoom 聊天窗口、有中场休息，结尾主持人还特意提醒"千万不要外传、不要录屏"——讽刺的是，这段录音最终还是流了出来，并在 7 月下旬被多家媒体以"四小时融资会议实录"为题广泛转述。</p>
+<p>把实录与公开报道对照，吻合度相当高：媒体报道的融资结构（总额约 500 亿元，梁文锋个人出资 200 亿、腾讯 100 亿、宁德时代 50 亿，外部投资人只有经济权益没有投票权、五年锁定期）与实录中"这次融资是精心挑选的""大家拿到的期权金额比较大"的说法互相印证；实录中反复出现的华为"九百五十"超节点，对应华为 2025 年公布、2026 年在 WAIC/MWC 真机亮相的 Atlas 950 SuperPoD；实录提到的"我们家出的高级语言 TileLang"、"四月底发了 V4、两三个月一版"的节奏，也都与公开信息一致。这些细节伪造成本很高，因此我倾向于认为<em class="hl">录音大体是真实的</em>，但不能排除流出过程中被剪辑、且个别数字经语音转写后有误差的可能。听感上还有一处值得注意：会中主持人称呼"梁总"、转写将说话人识别为"梁文峰"，若录音属实，其口径也只代表他面向投资人的叙事——面向投资人的话，天然带着说服的目的。</p>
+
+<h2>二、全篇只有一个论点：克制是竞争策略，不是美德</h2>
+<p>整场谈话表面上讲了愿景、开源、定价、组织等十几个话题，但骨架其实是同一个论证。梁文锋把它讲成了一个近乎博弈论的命题：</p>
+<blockquote>"拿的多的人会被拿的少的人打败……你愿景是拿的多，你就先输了。"<span class="q-ts">实录 01:11:28 起</span></blockquote>
+<p>这个论证的逻辑链是：AI 的最终市场大到"可能占人类 GDP 的百分之十"，在一个足够大且进入者众多的市场里，任何想拿走高额利润的玩家，都会被一个满足于更低利润的挑战者替代——OpenAI 会被 DeepSeek 挑战，DeepSeek 也会被更便宜的后来者挑战，直到利润率低到商业逻辑不成立为止。所以"只赚合理利润"不是情怀，而是<em class="hl">对这条竞争规律的提前认输与提前占位</em>：既然终局利润率注定被压到底，不如现在就把自己定位在那个终局位置上，让所有想赚大钱的对手在成本结构上先输给你。</p>
+<p>理解了这一点，谈话里几个看似分散的决策就全部串起来了。定价按"买设备十个月回本"（约六倍毛利）执行，刚好卡在让第三方拿开源权重独立部署也无利可图的位置——开源因此不会分流收入，反而变成生态护城河；最强模型也开源，因为"闭源看不到必然的好处"，而开源带来的人才号召力与社会善意是实打实的组织资源；不抢 C 端、不做超级 App、不追热点（视频生成"是好生意，但与智能上限无关"），因为"前面的是芝麻，后面的是西瓜"。这套打法本质上是把<em class="hl">低利润承诺当作战略武器</em>：它可信（因为有真实的成本优势兜底），所以能威慑，所以反而安全。</p>
+
+<h2>三、AGI 路线图：把"持续学习"钉在下一个瓶颈上</h2>
+<p>技术叙事部分是全篇信息密度最高的。他给出的阶梯是：语言模型 → 思维链（CoT）→ Agent → <em class="hl">持续学习</em> → 能自我迭代的"起点" → 具身智能。其中最鲜明的判断有三个。第一，当前一代技术在"给足上下文和指令"的前提下已经超过人类，差的不是聪明，而是像新员工入职两个月那样的持续学习能力——"AI 不缺品味和直觉，缺的是持续学习"。第二，这个问题全世界都还没有找到 work 的方法，DeepSeek 内部把它叫"摸奖"：不消耗卡、不立项、不分配资源，靠很多人平时去想。第三，下一代模型的第一用户是 DeepSeek 自己——"我们做的模型，第一目标不是大家用的好用，而是我们自己用的好用"，用 AI 加速 AI 研究，所以进程是非线性的、没有临界点的渐进。</p>
+<p>值得注意的是这套叙事与硅谷前沿实验室的内部共识（recursive self-improvement、AI research automation）几乎完全同构，分歧只在优先级取舍：他明确把世界模型、视频生成、多模态放到"组件"和"不在主线上"的位置。这是全篇最具争议的技术判断——多模态与世界模型是否真的与智能上限无关，行业远未有定论，这里更应读作 DeepSeek 在算力受限下的<em class="hl">被迫聚焦</em>，而非普适真理。他自己也说了实话：训不起 800B 激活的模型，"哪怕把五百亿全花掉也训不起"，所以只能在几十 B 激活的规模上把实验做透。约束塑造了路线，路线又被表述成了信仰。</p>
+
+<h2>四、算力账本：所有数字都指向同一个约束</h2>
+<p>实录里的数字彼此高度自洽，值得单独记录：现有约两万张 H 等效算力，大部分近一两个月才到位；融资款的花法是"合理价格内有多少卡买多少卡，半年花完最理想"，因为"钱变成英伟达卡比放银行划算"；与美国的差距被他归结为唯一变量——资源，"人上面几乎没有差距"；目前的叙事是"落后一到两年、用二十分之一的算力做出来"，目标是把时间差压缩到三到六个月；训一个对标 800B 激活的模型需要五万张 GB300 或二十万张华为 950，这在今天的中国"根本不会考虑"；下一代 150B–250B 激活的模型，乐观要到今年年底才开始训。</p>
+<p>这本账的言外之意比数字本身重要：DeepSeek 把自己的一切战略选择——低成本执念、开源、聚焦主线、不做垂直应用——都解释为<em class="hl">在算力硬约束下最大化"做成 AGI 概率"的最优解</em>。"成本越低，同样的算力就能承担越大的模型"，效率不是节俭美德，是穷人的杠杆。</p>
+
+<h2>五、最有信息量也最该存疑的部分：国产芯片</h2>
+<p>如果这份实录有"独家价值"，主要在华为这一段。他的论点是 CUDA 护城河正在被三件事瓦解：AI 本身能写代码重建生态；TileLang 这类高级内核语言让"把英伟达整套生态重写一遍"变得可行（他透露 V4 训练"用英伟达的卡，但已经不用英伟达的生态"，效率不降反升，损失仅百分之一二）；以及 AI 专用芯片与游戏卡血统的解耦让 CUDA 的兼容性优势失去意义。结论是"国产卡生态一年之内会被事实扭转认知，英伟达挡不住"，剩下的问题只有产能——华为分给 DeepSeek 的 950 只有一万六千张，约等于四千张 B 系列，"不够训下一代模型"，DeepSeek 用它的真实目的是"帮华为把生态做好"。硬件差距被他压缩成一个短语：<em class="hl">四倍加两年</em>（四张 950 顶一张 GB300，时间上落后两年），并预言"英伟达在掘自己的坟墓"。</p>
+<p>我的保留意见也集中在这里。第一，这部分最难被外部验证，恰恰也是最符合"中国 AI 叙事"传播需求的部分——如果录音有剪辑取舍，这里动机最强。第二，"生态一年扭转"是整场谈话中最激进的时间表，与他自己"产能今年明年后年都是瓶颈"的判断放在一起，实际可兑现的进度会温和得多。第三，TileLang 重写生态的效率数字出自当事人之口，缺乏第三方基准。这一段应当作"DeepSeek 的下注方向"来读，而不是"已经发生的事实"。</p>
+
+<h2>六、组织：愿景当操作系统，稳定性是唯一核心利益</h2>
+<p>组织部分的表述最反常识：没有组织架构、没有 KPI、没有成文愿景，"正事不超过一半"，不加班，决策"建立在共识的基础上"。他说公司唯一不可退让的核心利益是<em class="hl">团队稳定性</em>——"只要大家都不走，我一定能做成 AGI，其他都是时间问题"。这轮融资在他口中首先是一次员工期权的兑现工具，其次才是买卡的钱。这与公开报道的治理结构（投资人无投票权）读起来是同一件事：把一切可能动摇研究文化的外部力量隔离在外。</p>
+<p>但叙事内部有两处张力值得指出。其一，"松弛、不加班"与"最重要的核心研究员有一半在标数据"并存——后者是相当消耗的苦活，说明所谓松弛更多是研究方向上的自由，而非工作强度上的轻松。其二，他自己承认无组织的模式已经到头，"马上就得做调整，有些部门需要建立严谨的层级"——随着人数扩张，这家公司引以为傲的组织形态正处在被稀释的前夜。这可能是比算力更早到来的真正考验。</p>
+
+<h2>七、总评：一次罕见的"战略自白"，但要打两成折扣</h2>
+<p>通读全文，这份实录的价值不在爆料，而在完整性：它把 DeepSeek 过去两年所有让外界困惑的行为——极致低价、全量开源、不抢用户、不追热点、帮竞争对手部署——统一在一个自洽的框架里解释了一遍。这个框架的内核是冷静的：在一个终局利润率注定趋近于合理水平的超大市场里，克制者生存。这比"怀着善意做事"的道德叙事有力得多，也可信得多——善意在这里不是初衷的证明，而是策略的副产品，尽管他本人大概会说两者本就是一回事。</p>
+<p>需要打折扣的地方同样明确：这是面向投资人的话术场合，"平凡的人""不加班""用户赶都赶不走"带有明显的自我叙事成分；对世界模型和多模态的贬抑是资源约束下的立场而非中立判断；国产芯片时间表激进且不可验证；幻觉"只是产品问题"的轻描淡写在学术上站不住。此外始终要记住：我们读到的是一份未经当事人确认的流出录音的机器转写，个别数字（尤其是卡数、参数量）应以未来的官方口径为准。</p>
+<p>最后一个观察。整场两小时，最像"绝密"的信息其实只有一句:他不担心任何对手，只担心两件事——团队散掉，和卡买不够。一家被全世界研究的公司，把自己的脆弱点说得如此直白，这大概才是这份实录最值得被认真对待的理由。</p>
+
+<h2>参考与延伸</h2>
+<p class="refs">
+  全文实录（本分析的引文出处，含时间戳回查）：<a href="../deepseek-liangwenfeng/">DeepSeek 梁文锋投资人交流全文实录</a><br>
+  新浪科技：<a href="https://finance.sina.com.cn/tech/roll/2026-07-26/doc-inikawym3815164.shtml" target="_blank" rel="noopener">梁文锋 4 小时融资会议实录刷屏，看懂国产 AI 全新生存法则</a><br>
+  36 氪：<a href="https://www.36kr.com/p/3855773631976456" target="_blank" rel="noopener">曝 DeepSeek 融资细节，梁文锋如何保住控制权</a> · <a href="https://36kr.com/p/3837092707693698" target="_blank" rel="noopener">融资即将完成：梁文锋 200 亿、腾讯 100 亿、宁德时代 50 亿</a><br>
+  量子位：<a href="https://www.qbitai.com/2026/05/414432.html" target="_blank" rel="noopener">DeepSeek 首轮创纪录融资 500 亿，V4.1 定档 6 月</a><br>
+  钛媒体：<a href="https://www.tmtpost.com/8066516.html" target="_blank" rel="noopener">DeepSeek 最新估值 4800 亿，梁文锋身家登顶全球 AI 首富</a><br>
+  观察者网：<a href="https://www.guancha.cn/economy/2026_03_01_808398.shtml" target="_blank" rel="noopener">满配 8192 张昇腾卡，华为首次在海外展示全球最强超节点</a><br>
+  证券时报：<a href="https://stcn.com/article/detail/3345926.html" target="_blank" rel="noopener">华为公布昇腾 AI 芯片三年发展路线图</a>
+</p>
+
+<footer>
+  由 Claude 分析撰写 · 2026-07-26 · 观点仅供参考，不构成投资建议
+</footer>
+</div>
+</body>
+</html>
